@@ -5,12 +5,11 @@
 
 ```scss
 .example {
+    // обратите внимание на порядок @media -- он не случаен: от большего к меньшему
     padding: $padding-lg;
-
     @include media-breakpoint-down(md) {
        padding: $padding-md;
     }
-
     @include media-breakpoint-down(xs) {
        padding: $padding-xs;
     }
@@ -25,12 +24,11 @@
 
 ```scss
 .example {
+    // обратите внимание на порядок @media -- он не случаен: от меньшего к большему 
     padding: $padding-xs;
-
     @include media-breakpoint-up(md) {
        padding: $padding-md;
     }
-
     @include media-breakpoint-up(lg) {
        padding: $padding-lg;
     }
